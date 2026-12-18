@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WW",
+    "WB"
+  ],
+  "key": {
+    "W": { "tag": "minecraft:wool" },
+    "B": { "item": "minecraft:bone" }
+  },
+  "result": { "id": "pibbleplush:pibble_plush", "count": 1 }
+}
